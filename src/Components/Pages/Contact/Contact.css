@@ -1,0 +1,93 @@
+.ovs-contact {
+  background: linear-gradient(#1a1a1a9a, #1a1a1a49),
+    url(../../../Images/showcase-1597292.jpg);
+
+  min-height: 100vh;
+  background-attachment: fixed;
+  width: 100%;
+  padding: 3rem 0 0 6rem;
+  background-size: cover;
+  overflow: hidden;
+}
+.cd h1 {
+  color: #ffffffd0;
+  text-align: center;
+}
+.ovs-contact .cd {
+  background: #ffffff48;
+  padding: 90px;
+  margin: auto 0;
+  display: flex;
+  align-items: center;
+  animation: formCome 1s ease both;
+}
+@keyframes formCome {
+  from {
+    transform: scale(1.3) translateZ(-5000px);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) translateZ(0);
+    opacity: 1;
+  }
+}
+.ovs-contact .dc {
+  margin: auto 0;
+}
+/* Form.css */
+.transparent-form {
+  background-color: transparent !important;
+}
+
+.transparent-form .MuiOutlinedInput-root {
+  background-color: transparent !important;
+  color: white !important;
+}
+
+.transparent-form .MuiOutlinedInput-root fieldset {
+  border-color: white !important;
+}
+
+.transparent-form .MuiOutlinedInput-root:hover fieldset {
+  border-color: white !important;
+}
+
+.transparent-form .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: white !important;
+}
+
+.transparent-form .MuiInputLabel-root {
+  color: white !important;
+}
+
+.transparent-form .MuiInputLabel-root.Mui-focused {
+  color: white !important;
+}
+
+/* Handle autofill */
+.transparent-form input:-webkit-autofill,
+.transparent-form input:-webkit-autofill:hover,
+.transparent-form input:-webkit-autofill:focus {
+  -webkit-text-fill-color: white !important;
+  -webkit-box-shadow: 0 0 0px 1000px transparent inset !important;
+  transition: background-color 5000s ease-in-out 0s !important;
+}
+.transparent-btn {
+  background-color: transparent !important;
+  color: white !important;
+  border: 1px solid white !important;
+}
+
+.transparent-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+@media (max-width: 899px) {
+  .ovs-contact .cd {
+    margin-top: 0;
+    padding: 40px;
+  }
+  .ovs-contact {
+    padding: 6rem 0 0;
+  }
+}

@@ -1,0 +1,195 @@
+.ovs-cv {
+  background: linear-gradient(rgba(26, 26, 26, 0.7), rgba(26, 26, 26, 0.4)),
+    url(../../../Images/vladislava-malynina-iiVwGH284_s-unsplash.jpg);
+  padding: 3rem 0 0 5rem;
+  background-attachment: fixed;
+  background-size: cover;
+  overflow: hidden;
+  color: #fff;
+  animation: bgChange 145s infinite ease-in-out;
+}
+@keyframes bgChange {
+  0% {
+    background-size: 100%;
+    background-position: 100%;
+  }
+  50% {
+    background-size: 120%;
+    background-position: 80%;
+  }
+  100% {
+    background-size: 100%;
+    background-position: 100%;
+  }
+}
+.profile {
+  border: 2px solid rgba(26, 205, 255, 0.8);
+  position: relative;
+  padding: 25px 25px 0;
+  background: #1b252b83;
+  animation: popsIn 1s ease both;
+  transition: all 1s ease;
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 4px 4px 16px #00000057;
+  }
+}
+.crop {
+  animation: popRight 1s ease both;
+}
+@keyframes popRight {
+  from {
+    transform: scale(1.3) translateX(300px);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes popsIn {
+  from {
+    transform: scale(1.3) translateY(-300px);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+.cv-cover {
+  padding: 60px;
+  border-radius: 15px;
+  background: #1b252b83;
+  overflow: hidden;
+}
+.cv-cover p strong {
+  color: rgb(255, 255, 255);
+}
+.cv-cover p {
+  letter-spacing: 1px;
+  text-align: justify;
+  color: azure;
+}
+.cv-cover span {
+  background: #1b252b;
+  padding: 5px 30px;
+  font-size: 20px;
+  border-radius: 10px;
+  color: rgb(67, 210, 250);
+  letter-spacing: 3px;
+  top: -20px;
+  left: 20px;
+  gap: 10px;
+}
+.cv-cover .img {
+  border: 2px solid rgba(26, 205, 255, 0.8);
+  height: 300px;
+}
+.ovs-edu {
+  width: 48%;
+  border: 1px solid rgba(26, 205, 255, 0.24);
+  border-radius: 10px;
+  padding: 15px 25px 0;
+  margin-bottom: 30px;
+  transition: all 1s ease;
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 4px 4px 16px #0000005b;
+  }
+}
+.ovs-edu article {
+  top: -17px;
+  left: 10%;
+  font-size: 14px;
+  background: #1b252b;
+  color: rgb(67, 210, 250);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.info-c {
+  margin-top: 20px;
+}
+.exp-btn-card {
+  padding: 20px 30px;
+  width: 250px;
+  cursor: pointer;
+  margin: 20px;
+  border: 1px solid rgba(26, 205, 255, 0.8);
+  background: transparent;
+  color: azure;
+  transition: all 0.7s ease both;
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 4px 4px 16px #1a1a1a49;
+  }
+}
+.box {
+  border: 2px solid rgba(26, 205, 255, 0.8);
+  padding: 10px 20px;
+  width: 48%;
+  margin-bottom: 20px;
+  text-align: center;
+  background: transparent;
+  color: azure;
+  transition: all 1s ease;
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 4px 4px 16px #00000079;
+  }
+}
+.grow span {
+  height: 25px;
+  width: 100%;
+  background: transparent;
+  border: 1px solid rgba(26, 205, 255, 0.8);
+  margin-bottom: 10px;
+  border-radius: 0;
+  padding: 0;
+}
+.grow p {
+  margin-bottom: 0;
+  text-align: center;
+}
+.grow span i {
+  height: 100%;
+  background: rgb(26, 205, 255);
+  display: block;
+  transition: width 0.6s ease;
+}
+
+@media (max-width: 1024px) {
+  .ovs-cv .crop h1 {
+    font-size: 30px;
+  }
+  .ovs-cv .crop p {
+    font-size: 17px;
+  }
+}
+@media (max-width: 992px) {
+  .user,
+  .img {
+    display: none;
+  }
+  .grow {
+    margin-top: 20px;
+  }
+}
+@media (max-width: 899px) {
+  .ovs-cv {
+    padding: 6rem 0 0;
+  }
+}
+@media (max-width: 768px) {
+  .cv-cover {
+    padding: 0;
+  }
+  .cv-cover .bx {
+    margin: 0 10px;
+    padding: 20px 0;
+  }
+  .box,
+  .ovs-edu {
+    width: 98%;
+  }
+}

@@ -1,0 +1,99 @@
+.ovs-exp {
+  padding: 3rem 0 0 6rem;
+  background: linear-gradient(rgba(26, 26, 26, 0.6), rgba(26, 26, 26, 0.3)),
+    url(../../../Images/textile-6682226.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  color: #fff;
+  animation: bgChange 145s infinite ease-in-out;
+}
+@keyframes bgChange {
+  0%,
+  100% {
+    background-size: 100%;
+    background-position: center;
+  }
+  50% {
+    background-size: 120%;
+    background-position: 80% center;
+  }
+}
+.exp-btn {
+  animation: upCome 1s ease both;
+}
+.info p {
+  text-align: justify;
+}
+.info {
+  background: linear-gradient(rgba(26, 26, 26, 0.6), rgba(26, 26, 26, 0.3));
+  border-radius: 15px 0 0 15px;
+
+  margin-bottom: 15px;
+  height: 250px;
+  overflow-y: scroll;
+  animation: popIn 1s ease both;
+  transition: transform 0.5s ease, background 0.5s ease;
+}
+.info::-webkit-scrollbar {
+  width: 5px;
+}
+.info::-webkit-scrollbar-track {
+  background: #b9b9b93f;
+  border-radius: 10px;
+}
+.info::-webkit-scrollbar-thumb {
+  background: #e2e2e24f;
+  border-radius: 10px;
+}
+.info::-webkit-scrollbar-thumb:hover {
+  background: #e2e2e281;
+}
+.info:hover {
+  transform: scale(1.05) translateY(-10px);
+  background: linear-gradient(#1a1a1a75, #1a1a1a77);
+  z-index: 10;
+}
+.tabs {
+  color: rgba(255, 255, 255, 0.54) !important;
+  border: 1px solid rgba(245, 245, 245, 0.27) !important;
+  transition: all 0.3s ease;
+}
+.tabs:hover {
+  background: rgba(245, 245, 245, 0.27) !important;
+}
+.exp-tabs {
+  background: #1a1a1a !important;
+  color: #ddd !important;
+}
+@keyframes popIn {
+  from {
+    transform: scale(1.3) translateY(-300px);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes upCome {
+  from {
+    transform: scale(1.3) translateY(-100px);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+@media (max-width: 768px) {
+  .info:hover {
+    transform: scale(1.03) translateY(-5px);
+  }
+}
+
+@media (max-width: 899px) {
+  .ovs-exp {
+    padding: 6rem 0 0;
+  }
+}
